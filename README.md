@@ -42,6 +42,37 @@ short-video-script-skill/
 
 详见 `prompts/00_common/03_output_contract.md`。
 
+## 示例效果
+
+### 输入
+
+> 请把“BGE-M3 稀疏向量是什么”改写成一个 60 秒小红书短视频脚本
+
+### 输出片段
+
+**推荐标题：**
+
+为什么你的 RAG 召回总漏关键信息？试试 BGE-M3 稀疏向量
+
+**开头 3 秒钩子：**
+
+你的 RAG 搜不到「Transformer」这个词？问题可能出在向量上。
+
+**口播片段：**
+
+大部分人做向量检索，只知道稠密向量。把文本变成一串浮点数，语义相近就聚在一起。  
+但它有个问题：对罕见词、专有名词和精确匹配不一定稳定。
+
+这就是稀疏向量出场的地方。你可以把它理解成「关键词加权向量」：它会判断哪些词对当前文本更重要，然后给这些词更高的权重。
+
+BGE-M3 的特点是可以同时输出稠密向量和稀疏向量。稠密向量更适合语义理解，稀疏向量更适合精确匹配。两者结合，通常更适合 RAG 和 AI 搜索场景。
+
+完整示例见：[`examples/tech-ai-bge-m3-sparse-vector.md`](examples/tech-ai-bge-m3-sparse-vector.md)
+
+示例效果图：
+
+![`images/1783231156829.jpg`](images/1783231156829.jpg)
+
 ## 反馈
 
 可以通过 GitHub Issue 或 `feedback/feedback_template.md` 反馈生成质量。
